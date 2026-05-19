@@ -4,6 +4,10 @@ Collections experimentation framework for testing segmented recovery offers, cha
 
 <!-- FOUNDER_OS_STANDARD_README -->
 
+## Portfolio role
+
+This is a fintech collections experiment repo. It shows segmented recovery logic, A/B testing structure, and BI-ready outputs. Treat the demo readout as illustrative unless the source data and assumptions are replaced and documented.
+
 ## The founder problem
 
 Collections teams often treat borrowers the same even though delinquency stage, risk, channel preference, and offer sensitivity differ. That wastes contact effort and leaves recovery on the table.
