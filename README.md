@@ -1,5 +1,9 @@
 # Collections Strategy A/B Testing Engine
 
+> **Maintenance status**
+>
+> Active maintenance has ended. The CLI and synthetic comparison remain available. The proposed [Streamlit comparison dashboard](https://github.com/shubham1502-hue/collections-strategy-engine/issues/3) remains unfinished. The dashboard image is a static example.
+
 Collections experimentation framework for testing segmented recovery offers, channel timing, and operational lift.
 
 <!-- FOUNDER_OS_STANDARD_README -->
@@ -120,7 +124,7 @@ This is a niche fintech operating module. It complements the payments and transa
 
 This is not a generic ML demo. It is an experiment design workflow for collections strategy decisions.
 
-## Roadmap
+## Historical roadmap
 
 - synthetic default dataset
 - streamlined smoke test
@@ -128,9 +132,9 @@ This is not a generic ML demo. It is an experiment design workflow for collectio
 - Tableau workbook export
 - policy risk notes
 
-## Contributing
+## Contributions
 
-Practical improvements are welcome when they make the workflow easier to fork, run, or adapt. Keep changes focused on the operating workflow and avoid adding private data or mandatory paid dependencies.
+Thank you to everyone who contributed. The commit history and past reviews preserve that work. Please use a fork for further development.
 
 ## License
 
